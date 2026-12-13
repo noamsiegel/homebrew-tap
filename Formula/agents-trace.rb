@@ -1,8 +1,8 @@
 class AgentsTrace < Formula
   desc "Capture AI coding session transcripts as PR-linked gists"
   homepage "https://github.com/noamsiegel/agents-trace"
-  url "https://github.com/noamsiegel/agents-trace/archive/refs/tags/v0.12.1.tar.gz"
-  sha256 "7ce45fb7311d3be03be0b561ea922d611b50542da47e79496819bcb46d56b434"
+  url "https://github.com/noamsiegel/agents-trace/archive/refs/tags/v0.13.0.tar.gz"
+  sha256 "62f7c55fed002dfc67e5c6157f96df0b859aff35025b22a80ae94c3ffd4bb481"
   license "MIT"
   head "https://github.com/noamsiegel/agents-trace.git", branch: "main"
 
